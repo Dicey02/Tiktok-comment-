@@ -36,3 +36,11 @@ Try it here: [https://tiktok-comment-app.onrender.com](https://tiktok-comment-ap
 ---
 
 ## 📦 Project Structure
+.
+├── main.py
+├── requirements.txt
+├── src/
+│   └── app/
+│       ├── __init__.py
+│       └── routes.py
+└── README.md
